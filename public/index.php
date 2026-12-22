@@ -9,3 +9,8 @@ spl_autoload_register(function ($class){
 });
 
 require BASE_PATH . 'Core/router.php';
+
+SELECT tickets.id, tickets.title, tickets.priority, tickets.status, tickets.created_at, users.name AS author
+FROM tickets
+JOIN users ON tickets.user_id = users.id
+ORDER BY tickets.created_at DESC;
