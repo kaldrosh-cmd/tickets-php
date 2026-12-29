@@ -17,7 +17,11 @@
       <?php foreach ($tickets as $ticket) : ?>
         <tr>
           <td><?= htmlspecialchars($ticket['id']) ?></td>
-          <td><?= htmlspecialchars($ticket['title']) ?></td>
+          <td>
+            <a href="/ticket?id=<?= $ticket['id'] ?>">
+          <?= htmlspecialchars($ticket['title']) ?>
+            </a>
+          </td>
           <td><?= htmlspecialchars($ticket['priority']) ?></td>
           <td><?= htmlspecialchars($ticket['status']) ?></td>
           <td><?= htmlspecialchars($ticket['author']) ?></td>
