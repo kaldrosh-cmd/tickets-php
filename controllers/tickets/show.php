@@ -10,6 +10,9 @@ FROM tickets
 JOIN users ON tickets.user_id = users.id
 WHERE tickets.id = :id", [':id' => $id])->findOrFail();
 
+$currentUserId = 1;
+authorize($currentUserId === $ticket['user_id']);
+
 view('tickets/show.view.php', [
     'heading' => 'Ticket',
     'ticket' => $ticket,
