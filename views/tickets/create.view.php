@@ -1,0 +1,25 @@
+<?php require base_path('views/partials/head.php') ?>
+<?php require base_path('views/partials/nav.php') ?>
+<?php require base_path('views/partials/banner.php') ?>
+<main>
+  <form method="POST" action="/tickets/create">
+    <p>
+      <label for="title">Title</label>
+      <input type="text" id="title" name="title">
+    </p>
+    <p>
+      <label for="description">Description</label>
+      <textarea id="description" name="description" rows="5"></textarea>
+    </p>
+    <p>
+      <label for="priority">Priority</label>
+      <select id="priority" name="priority">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+    </p>
+    <button type="submit">Create</button>
+  </form>
+</main>
+<?php require base_path('views/partials/foot.php') ?>

@@ -4,6 +4,7 @@
 <main>
   <table>
     <thead>
+      <p><a href="/tickets/create">New ticket</a></p>
       <tr>
         <th>ID</th>
         <th>Title</th>
