@@ -8,7 +8,7 @@ class Validator
     {
         $value = trim($value);
 
-        return strlen($value) >= $min && strlen($value) <= $max;
+        return mb_strlen($value) >= $min && mb_strlen($value) <= $max;
     }
 
     public static function email($value) 
