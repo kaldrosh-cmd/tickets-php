@@ -13,6 +13,13 @@ WHERE tickets.id = :id", [':id' => $id])->findOrFail();
 $currentUserId = 1;
 authorize($currentUserId === $ticket['user_id']);
 
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $db->query("DELETE FROM tickets
+    WHERE tickets.id = :id", [':id' => $id]);
+    header('Location: /tickets');
+    exit();
+}
+
 view('tickets/show.view.php', [
     'heading' => 'Ticket',
     'ticket' => $ticket,

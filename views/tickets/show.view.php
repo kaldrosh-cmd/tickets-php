@@ -11,5 +11,8 @@
     <li>Author: <?= htmlspecialchars($ticket['author']) ?></li>
     <li>Created: <?= htmlspecialchars($ticket['created_at']) ?></li>
   </ul>
+  <form method="POST" action="/ticket?id=<?= $ticket['id'] ?>">
+    <button type="submit">Delete</button>
+  </form>
 </main>
 <?php require base_path('views/partials/foot.php') ?>

@@ -21,8 +21,8 @@
       <label for="priority">Priority</label>
       <select id="priority" name="priority">
         <option value="low">Low</option>
-        <option value="medium">Medium</option>
-        <option value="high">High</option>
+        <option value="medium" <?= ($_POST['priority'] ?? '') === 'medium' ? 'selected' : '' ?>>Medium</option>
+        <option value="high"<?= ($_POST['priority'] ?? '') === 'high' ? 'selected' : '' ?>>High</option>
       </select>
       <?php if (isset($errors['priority'])) : ?>
         <span><?= $errors['priority'] ?></span>
