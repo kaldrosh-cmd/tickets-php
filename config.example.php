@@ -2,14 +2,14 @@
 
 return [
     'database' => [
-        'host' => 'example',
-        'port' => 'example',
-        'dbname' => 'example',
-        'charset' => 'example',
+        'host' => 'localhost',
+        'port' => 3306,
+        'dbname' => 'tickets_app',
+        'charset' => 'utf8mb4',
     ],
 
     'creds' => [
-        'username' => 'example',
-        'password' => 'example',
+        'username' => 'app',
+        'password' => '****',
     ]
 ];
